@@ -16,13 +16,13 @@ The transposition in parentheses is calculated relative to the previous line's t
 ![image](https://github.com/ArijanJ/midi-converter/assets/56356662/b80c126f-8dff-4ca1-9fcd-d739a0a683de)
 
 ## Automatic transposing
-> The best transposition is defined as having the least amount of (lowercases + invalid notes + out of range/88key notes)
-
 The `Auto-transpose` button sets the global transposition to the best one for the entire sheet (within ±11 steps).
 
 The `Line-based auto-transpose` button is very experimental and transposes each line to its best, but also considers the previous line to make the changes somewhat more convenient.
 
 You can middle-click a single line to automatically transpose it with no regard to the previous transposition.
+
+You can also hold `ctrl` and middle-click a line to transpose it and every other line below it. This is useful if line-based auto-transpose goes off the rails.
 
 # Quantize
 Depending on where your MIDI file comes from, the chords may be microscopically rolled or arpeggiated, which causes them to be seen as separate notes:
